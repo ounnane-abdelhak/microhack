@@ -1,1 +1,4 @@
 # microhack
+
+SOA team project for microhack hackathon
+smart app for port management
